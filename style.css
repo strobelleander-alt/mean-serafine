@@ -1,0 +1,428 @@
+/* Allgemeine Gestaltung */
+
+body {
+    margin: 0;
+    background-color: #0c0707;
+    color: #f5f1ed;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Navigation */
+
+header {
+    height: 70px;
+    padding: 0 40px 0 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #100909;
+}
+
+
+.logo {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+.logo span {
+    color: #d72c36;
+}
+
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+
+nav a {
+    color: #aaa19d;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+nav a:hover {
+    color: white;
+}
+
+
+nav .aktiv {
+    padding-bottom: 8px;
+
+    color: white;
+
+    border-bottom: 2px solid #d72c36;
+}
+
+
+/* Wiederkehrende Gestaltung */
+
+.kleine-ueberschrift {
+    color: #e84b51;
+
+    text-transform: uppercase;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+
+.button {
+    display: inline-block;
+
+    padding: 17px 32px;
+
+    background-color: #c51f2b;
+    color: white;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    border-radius: 4px;
+}
+
+
+/* Startseite */
+
+#start {
+    height: 765px;
+
+    text-align: center;
+
+    background-image: url("images/bild-startseite.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.inhalt {
+    padding-top: 145px;
+}
+
+
+#start h1 {
+    margin: 30px 0 20px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 120px;
+    font-weight: 700;
+    font-style: italic;
+
+    line-height: 1;
+}
+
+
+.beschreibung {
+    width: 600px;
+    margin: 0 auto 35px;
+
+    color: white;
+
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+
+/* Bandbeschreibung auf der Startseite */
+
+#band {
+    min-height: 680px;
+    padding: 80px 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    background-color: #100a0a;
+}
+
+
+.band-text {
+    width: 50%;
+}
+
+
+#band h2 {
+    margin: 25px 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: 43px;
+    font-weight: 700;
+    font-style: italic;
+
+    line-height: 1.2;
+}
+
+
+.band-beschreibung {
+    max-width: 540px;
+
+    color: #c7bfbb;
+
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.merkmale {
+    margin-top: 30px;
+}
+
+
+.merkmale span {
+    display: inline-block;
+
+    margin-right: 8px;
+    padding: 11px 18px;
+
+    border: 1px solid #4c4141;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.band-bild {
+    width: 600px;
+    height: 400px;
+}
+
+
+.band-bild img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+}
+
+
+/* Allgemeiner Seitenkopf */
+
+.seiten-kopf {
+    padding: 90px 30px 65px;
+
+    text-align: center;
+
+    background-color: #100a0a;
+}
+
+
+.seiten-kopf h1 {
+    max-width: 900px;
+    margin: 25px auto;
+
+    font-family: "Playfair Display", serif;
+    font-size: 65px;
+    font-weight: 700;
+    font-style: italic;
+
+    line-height: 1.2;
+}
+
+
+.seiten-einleitung {
+    width: 600px;
+    margin: 0 auto;
+
+    color: #c7bfbb;
+
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* Bandmitglieder */
+
+.mitglieder {
+    padding: 20px 30px 100px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    background-color: #100a0a;
+}
+
+
+.mitglied {
+    width: 255px;
+}
+
+
+.mitglied img {
+    width: 255px;
+    height: 355px;
+
+    object-fit: cover;
+
+    border: 1px solid #403535;
+    border-radius: 6px;
+}
+
+
+.mitglied h2 {
+    margin: 20px 0 8px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+.mitglied h3 {
+    margin: 0 0 15px;
+
+    color: #e84b51;
+
+    text-transform: uppercase;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+.mitglied p {
+    margin: 0;
+
+    color: #bdb5b1;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Kontaktseite */
+
+.kontakt-inhalt {
+    padding: 70px 30px 100px;
+
+    background-color: #100a0a;
+}
+
+
+.kontakt-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px;
+
+    text-align: center;
+
+    background-color: #0c0707;
+
+    border: 1px solid #302525;
+    border-radius: 7px;
+}
+
+
+.kontakt-daten {
+    display: flex;
+    gap: 80px;
+}
+
+
+.kontakt-punkt {
+    width: 50%;
+}
+
+
+.kontakt-punkt .kleine-ueberschrift {
+    margin: 0 0 15px;
+}
+
+
+.kontakt-punkt a {
+    color: #f5f1ed;
+
+    text-decoration: none;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.kontakt-punkt a:hover {
+    color: #e84b51;
+}
+
+
+/* Kontakt-Aufruf */
+
+.kontakt-aufruf {
+    padding: 100px 30px;
+
+    text-align: center;
+
+    background-color: #090505;
+}
+
+
+.kontakt-aufruf h2 {
+    margin: 0 0 25px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+.kontakt-aufruf p {
+    margin-bottom: 30px;
+
+    color: #bdb5b1;
+
+    font-size: 16px;
+}
+
+
+/* Footer */
+
+footer {
+    height: 95px;
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #100a0a;
+
+    border-top: 1px solid #2b2020;
+}
+
+
+.footer-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+.copyright {
+    color: #716966;
+
+    font-size: 12px;
+}
